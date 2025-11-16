@@ -20,3 +20,5 @@ currently absent in MATLAB's standard library.
 
 ## Dependencies
 The code is tested in MATLAB R2025b, but should work in some older versions as well.
+
+[![View Additional-Validators-for-MATLAB on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://se.mathworks.com/matlabcentral/fileexchange/182612-additional-validators-for-matlab)
